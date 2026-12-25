@@ -39,3 +39,6 @@ footer{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;paddin
 @media(max-width:900px){nav{display:none}.cards,.doctors{grid-template-columns:1fr 1fr}.visit{grid-template-columns:1fr}.note{display:none}.hero-card{left:1rem;right:1rem}.stats{left:1rem;right:1rem;position:relative;margin-top:2rem}blockquote{display:none}}
 @media(max-width:560px){.cards,.doctors,form#book{grid-template-columns:1fr}.panel{margin:.5rem;padding:1.4rem}h1{font-size:3.6rem}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+.mobile-bar{display:none}
+@media(max-width:760px){.mobile-bar{display:grid;grid-template-columns:1fr 1.3fr 1fr;position:fixed;left:.7rem;right:.7rem;bottom:.7rem;z-index:70;background:#082f49ee;backdrop-filter:blur(14px);border:1px solid #ffffff33;border-radius:20px;overflow:hidden}.mobile-bar a{padding:1rem .4rem;text-align:center;text-decoration:none;font-weight:800}.mobile-bar a:nth-child(2){background:#e9f4f6;color:#082f49}#aiFab{bottom:5.6rem;right:.7rem;padding:.85rem 1rem}body{padding-bottom:5rem}header .pill{display:none}}
